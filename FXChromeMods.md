@@ -4,3 +4,8 @@ This add-on is needed because the FXChrome theme has so many styles for customiz
 * Make one big style sheet, comment blocks with name `/*start - name*/...../*end - name*/`, do find replace on that and update stylesheet
 * On browse type, save image to folder with name of that mod
 * Typing `about:fxchrome` will launch up the addons page with FXChromeMods panel open
+
+#### FXChromeMods Backend
+* Located at http://fxchromemods.netii.net/
+* Anyone can submit things, and it will come in for review
+* If username/password is that of dkgo or myself then no need for review, it makes the change right away
